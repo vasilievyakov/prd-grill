@@ -1,0 +1,4 @@
+interface:
+  display_name: "PRD Grill"
+  short_description: "Interview that produces a nine-block mini-PRD"
+  default_prompt: "Use $prd-grill to interview me about this project and write a mini-PRD."
